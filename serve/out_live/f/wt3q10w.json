@@ -6,10 +6,10 @@
  "status": "green",
  "message": "Nothing unusual for this location today.",
  "as_of": "2026-11-25",
- "generated_at": "2026-11-28T21:21:51",
+ "generated_at": "2026-11-29T21:28:01",
  "weather": {
-  "staleness_days": 3,
-  "rain3d_pctl": 0.571,
+  "staleness_days": 4,
+  "rain3d_pctl": 0.572,
   "rain30d_pctl": 0.9,
   "rain3d_mm": 1.4,
   "spi90": 0.635,
