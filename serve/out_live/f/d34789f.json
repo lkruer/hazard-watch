@@ -5,34 +5,34 @@
  "lon": -75.56,
  "status": "unknown",
  "message": "Rainfall sources disagree here right now, so rain-based scores are not trustworthy. Treat those as unknown and rely on local guidance.",
- "as_of": "2026-11-26",
- "generated_at": "2026-12-01T04:14:26",
+ "as_of": "2026-11-29",
+ "generated_at": "2026-12-02T11:59:18",
  "weather": {
-  "staleness_days": 5,
-  "rain3d_pctl": 0.993,
+  "staleness_days": 3,
+  "rain3d_pctl": 0.58,
   "rain30d_pctl": 1.0,
-  "rain3d_mm": 79.4,
-  "spi90": 0.947,
-  "spi365": 0.415,
-  "p_severe_drought": 0.131,
+  "rain3d_mm": 20.1,
+  "spi90": 0.953,
+  "spi365": 0.435,
+  "p_severe_drought": 0.112,
   "data_quality": "disagree",
   "data_quality_reasons": [
    "pattern corr 0.484",
-   "recent ratio 1.99 vs own baseline 0.648"
+   "recent ratio 2.025 vs own baseline 0.648"
   ],
   "data_quality_detail": {
    "corr_monthly": 0.484,
    "annual_ratio_power_over_era5": 0.648,
    "recent": "ok",
-   "recent_power_mm": 954,
-   "recent_era5_mm": 479,
-   "recent_ratio": 1.99
+   "recent_power_mm": 973,
+   "recent_era5_mm": 480,
+   "recent_ratio": 2.025
   },
-  "fire_danger": 0.06,
+  "fire_danger": 0.138,
   "fire_alert": false,
   "fire_watch": false,
-  "kbdi": 18.0,
-  "fire_date": "2026-11-26"
+  "kbdi": 19.0,
+  "fire_date": "2026-11-29"
  },
  "static": {
   "tier_susceptibility": "A",
