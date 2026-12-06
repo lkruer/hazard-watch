@@ -6,15 +6,15 @@
  "status": "unknown",
  "message": "Rainfall sources disagree here right now, so rain-based scores are not trustworthy. Treat those as unknown and rely on local guidance.",
  "as_of": "2026-12-01",
- "generated_at": "2026-12-05T21:31:08",
+ "generated_at": "2026-12-06T21:30:18",
  "weather": {
-  "staleness_days": 4,
+  "staleness_days": 5,
   "rain3d_pctl": 0.994,
   "rain30d_pctl": 0.638,
   "rain3d_mm": 0.0,
-  "spi90": 0.122,
-  "spi365": 0.399,
-  "p_severe_drought": 0.154,
+  "spi90": 0.124,
+  "spi365": 0.4,
+  "p_severe_drought": 0.145,
   "data_quality": "disagree",
   "data_quality_reasons": [
    "pattern corr 0.546",
@@ -24,9 +24,9 @@
    "corr_monthly": 0.546,
    "annual_ratio_power_over_era5": 5.023,
    "recent": "disagree",
-   "recent_power_mm": 40,
+   "recent_power_mm": 38,
    "recent_era5_mm": 6,
-   "recent_ratio": 5.725
+   "recent_ratio": 5.456
   },
   "fire_danger": 0.219,
   "fire_alert": false,
