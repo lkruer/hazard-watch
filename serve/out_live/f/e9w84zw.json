@@ -5,33 +5,35 @@
  "lon": -13.23,
  "status": "unknown",
  "message": "Rainfall sources disagree here right now, so rain-based scores are not trustworthy. Treat those as unknown and rely on local guidance.",
- "as_of": "2026-12-01",
- "generated_at": "2026-12-06T21:30:04",
+ "as_of": "2026-12-08",
+ "generated_at": "2026-12-08T03:11:31",
  "weather": {
-  "staleness_days": 5,
-  "rain3d_pctl": 0.713,
-  "rain30d_pctl": 0.531,
+  "staleness_days": 0,
+  "rain_tail_source": "last 7 days from ERA5 (Open-Meteo), bias-corrected (POWER feed paused 2026-12-01)",
+  "rain3d_pctl": 0.796,
+  "rain30d_pctl": 0.538,
   "rain3d_mm": 0.1,
-  "spi90": 0.041,
-  "spi365": 0.025,
-  "p_severe_drought": 0.768,
+  "spi90": 0.036,
+  "spi365": 0.023,
+  "p_severe_drought": 0.673,
   "data_quality": "disagree",
   "data_quality_reasons": [
-   "recent ratio 0.042 vs own baseline 1.345"
+   "recent ratio 0.054 vs own baseline 1.345"
   ],
   "data_quality_detail": {
    "corr_monthly": 0.805,
    "annual_ratio_power_over_era5": 1.345,
    "recent": "disagree",
-   "recent_power_mm": 74,
-   "recent_era5_mm": 1763,
-   "recent_ratio": 0.042
+   "recent_power_mm": 73,
+   "recent_era5_mm": 1368,
+   "recent_ratio": 0.054
   },
   "fire_danger": 0.289,
   "fire_alert": false,
   "fire_watch": false,
-  "kbdi": 741.0,
-  "fire_date": "2026-12-01"
+  "kbdi": 762.0,
+  "fire_date": "2026-12-08",
+  "fire_tail_source": "recent days from ERA5 (Open-Meteo), bias-corrected"
  },
  "static": {
   "tier_susceptibility": "B",
@@ -47,6 +49,7 @@
  },
  "caveats": [
   "percentiles vs this location's own 2004-present record",
-  "not an official warning; consult local authorities"
+  "not an official warning; consult local authorities",
+  "NASA POWER's feed is delayed right now; the most recent days come from ERA5, bias-corrected against this cell's own overlap with POWER"
  ]
 }

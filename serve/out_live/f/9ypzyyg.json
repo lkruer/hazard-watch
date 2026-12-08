@@ -3,23 +3,25 @@
  "name": "Memphis, USA",
  "lat": 35.15,
  "lon": -90.05,
- "status": "yellow",
- "message": "Worth watching: a long drought is in progress. Not an alert, but conditions are unusual.",
- "as_of": "2026-12-01",
- "generated_at": "2026-12-06T21:30:15",
+ "status": "green",
+ "message": "Nothing unusual for this location today.",
+ "as_of": "2026-12-08",
+ "generated_at": "2026-12-08T03:12:30",
  "weather": {
-  "staleness_days": 5,
-  "rain3d_pctl": 0.581,
-  "rain30d_pctl": 0.403,
-  "rain3d_mm": 7.9,
-  "spi90": 0.113,
-  "spi365": 0.011,
-  "p_severe_drought": 0.6,
-  "fire_danger": 0.219,
+  "staleness_days": 0,
+  "rain_tail_source": "last 7 days from ERA5 (Open-Meteo), bias-corrected (POWER feed paused 2026-12-01)",
+  "rain3d_pctl": 0.901,
+  "rain30d_pctl": 0.713,
+  "rain3d_mm": 33.3,
+  "spi90": 0.305,
+  "spi365": 0.124,
+  "p_severe_drought": 0.326,
+  "fire_danger": 0.107,
   "fire_alert": false,
   "fire_watch": false,
-  "kbdi": 441.0,
-  "fire_date": "2026-12-01"
+  "kbdi": 190.0,
+  "fire_date": "2026-12-08",
+  "fire_tail_source": "recent days from ERA5 (Open-Meteo), bias-corrected"
  },
  "static": {
   "tier_susceptibility": "B",
@@ -35,6 +37,7 @@
  },
  "caveats": [
   "percentiles vs this location's own 2004-present record",
-  "not an official warning; consult local authorities"
+  "not an official warning; consult local authorities",
+  "NASA POWER's feed is delayed right now; the most recent days come from ERA5, bias-corrected against this cell's own overlap with POWER"
  ]
 }
