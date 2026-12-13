@@ -5,14 +5,14 @@
  "lon": 32.56,
  "status": "unknown",
  "message": "Rainfall sources disagree here right now, so rain-based scores are not trustworthy. Treat those as unknown and rely on local guidance.",
- "as_of": "2026-12-09",
- "generated_at": "2026-12-12T06:46:14",
+ "as_of": "2026-12-10",
+ "generated_at": "2026-12-13T05:23:10",
  "weather": {
   "staleness_days": 3,
   "rain3d_pctl": 0.994,
-  "rain30d_pctl": 0.813,
+  "rain30d_pctl": 0.827,
   "rain3d_mm": 0.0,
-  "spi90": 0.249,
+  "spi90": 0.243,
   "spi365": 0.398,
   "p_severe_drought": 0.112,
   "data_quality": "disagree",
@@ -26,13 +26,13 @@
    "recent": "disagree",
    "recent_power_mm": 32,
    "recent_era5_mm": 4,
-   "recent_ratio": 6.005
+   "recent_ratio": 5.947
   },
-  "fire_danger": 0.107,
+  "fire_danger": 0.08,
   "fire_alert": false,
   "fire_watch": false,
   "kbdi": 746.0,
-  "fire_date": "2026-12-09"
+  "fire_date": "2026-12-10"
  },
  "static": {
   "tier_susceptibility": "B",
