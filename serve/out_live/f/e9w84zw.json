@@ -6,9 +6,9 @@
  "status": "unknown",
  "message": "Rainfall sources disagree here right now, so rain-based scores are not trustworthy. Treat those as unknown and rely on local guidance.",
  "as_of": "2026-12-12",
- "generated_at": "2026-12-15T10:59:34",
+ "generated_at": "2026-12-16T06:48:01",
  "weather": {
-  "staleness_days": 3,
+  "staleness_days": 4,
   "rain3d_pctl": 0.796,
   "rain30d_pctl": 0.574,
   "rain3d_mm": 0.1,
