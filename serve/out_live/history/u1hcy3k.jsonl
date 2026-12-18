@@ -79,3 +79,4 @@
 {"as_of": "2026-12-12", "status": "green", "rain3d_pctl": 0.891, "rain30d_pctl": 0.903, "spi90": 0.909, "fire_danger": 0.011, "flood_pctl": null}
 {"as_of": "2026-12-13", "status": "green", "rain3d_pctl": 0.746, "rain30d_pctl": 0.879, "spi90": 0.85, "fire_danger": 0.047, "flood_pctl": null}
 {"as_of": "2026-12-14", "status": "green", "rain3d_pctl": 0.693, "rain30d_pctl": 0.886, "spi90": 0.873, "fire_danger": 0.011, "flood_pctl": null}
+{"as_of": "2026-12-15", "status": "green", "rain3d_pctl": 0.639, "rain30d_pctl": 0.86, "spi90": 0.853, "fire_danger": 0.011, "flood_pctl": null}
