@@ -5,21 +5,21 @@
  "lon": 114.31,
  "status": "yellow",
  "message": "Worth watching: rain is unusually heavy for the season. Not an alert, but conditions are unusual.",
- "as_of": "2026-12-16",
- "generated_at": "2026-12-19T17:55:26",
+ "as_of": "2026-12-17",
+ "generated_at": "2026-12-20T17:56:51",
  "weather": {
   "staleness_days": 3,
-  "rain3d_pctl": 0.947,
+  "rain3d_pctl": 0.953,
   "rain30d_pctl": 0.996,
-  "rain3d_mm": 15.1,
-  "spi90": 0.97,
-  "spi365": 0.815,
+  "rain3d_mm": 15.9,
+  "spi90": 0.968,
+  "spi365": 0.816,
   "p_severe_drought": 0.017,
   "fire_danger": 0.0,
   "fire_alert": false,
   "fire_watch": false,
   "kbdi": 0.0,
-  "fire_date": "2026-12-16"
+  "fire_date": "2026-12-17"
  },
  "static": {
   "tier_susceptibility": "B",
