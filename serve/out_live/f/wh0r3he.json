@@ -5,21 +5,21 @@
  "lon": 90.4,
  "status": "green",
  "message": "Nothing unusual for this location today.",
- "as_of": "2026-12-24",
- "generated_at": "2026-12-27T18:35:52",
+ "as_of": "2026-12-25",
+ "generated_at": "2026-12-28T23:31:28",
  "weather": {
   "staleness_days": 3,
   "rain3d_pctl": 0.73,
-  "rain30d_pctl": 0.632,
+  "rain30d_pctl": 0.634,
   "rain3d_mm": 0.0,
-  "spi90": 0.194,
+  "spi90": 0.203,
   "spi365": 0.772,
   "p_severe_drought": 0.038,
-  "fire_danger": 0.305,
+  "fire_danger": 0.29,
   "fire_alert": false,
   "fire_watch": false,
-  "kbdi": 699.0,
-  "fire_date": "2026-12-24"
+  "kbdi": 703.0,
+  "fire_date": "2026-12-25"
  },
  "static": {
   "tier_susceptibility": "B",
